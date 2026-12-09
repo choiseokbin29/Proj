@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "yubang-864",
-  "title": "유방동 864 태양광 설치 제안",
+  "title": "테니스태양광1호",
   "address": "경기도 용인시 처인구 유방동 864번지 일원",
   "issueDate": "2026-12-09",
-  "revision": "R02",
+  "revision": "R03",
   "status": "도면 기반 상담 초안",
   "source": {
     "app": "고객 제공 공사도면",
@@ -9387,18 +9387,19 @@
     "recPrice": 70000,
     "recWeight": 1.5,
     "yieldKwh": 1200,
-    "costPerKw": 1350000,
+    "costPerKw": 1030000,
     "annualOpex": 2000000,
     "interestRate": 3,
     "loanYears": 10,
-    "basis": "SMP·REC·발전량은 상담 가정값 · 공사 공급단가 135만원/kW는 사용자 지정",
+    "basis": "SMP·REC·발전량은 상담 가정값 · 공사 공급단가 103만원/kW는 사용자 지정",
     "vatRate": 0.1,
     "gridConnectionExcluded": true,
-    "priceBasis": "사용자 지정 고객 공급단가 · 부가세·한전 인입비 별도"
+    "priceBasis": "사용자 지정 고객 공급단가 103만원/kW · 부가세·한전 인입비 별도"
   },
   "links": {
     "managementUrl": null,
     "sourcePdf": null
   },
-  "documentNote": "고객 제공 공사도면을 기준으로 작성했습니다. 도면상 용도는 운동시설(테니스장)이며 B동 부속동 12.15㎡는 배치에서 제외했습니다. 태양광 모듈·설치비·발전량·SMP·REC는 별도 확정 자료가 없어 상담 가정값입니다. 지붕면은 평면으로 단순화했고 건물 높이 12.5m는 입체 시현 가정입니다."
+  "documentNote": "고객 제공 공사도면을 기준으로 작성했습니다. 도면상 용도는 운동시설(테니스장)이며 B동 부속동 12.15㎡는 배치에서 제외했습니다. 태양광 모듈·설치비·발전량·SMP·REC는 별도 확정 자료가 없어 상담 가정값입니다. 지붕면은 평면으로 단순화했고 건물 높이 12.5m는 입체 시현 가정입니다.",
+  "appName": "테니스태양광1호"
 }

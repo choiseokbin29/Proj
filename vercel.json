@@ -1,1 +1,38 @@
-{"version":2,"buildCommand":null,"outputDirectory":"public","rewrites":[{"source":"/p/:id","destination":"/index.html"},{"source":"/api/proposals/:id","destination":"/proposals/:id.json"}],"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"},{"key":"X-Content-Type-Options","value":"nosniff"}]}]}
+{
+  "version": 2,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/p/yubang-864",
+      "destination": "/tennis1.html"
+    },
+    {
+      "source": "/p/yubang-864/",
+      "destination": "/tennis1.html"
+    },
+    {
+      "source": "/p/:id",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/api/proposals/:id",
+      "destination": "/proposals/:id.json"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ]
+}
