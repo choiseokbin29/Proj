@@ -19,6 +19,15 @@
       "sourceDesignId": "drawing-A-3",
       "managementUrl": null,
       "title": "테니스태양광1호"
+    },
+    {
+      "id": "bluehands",
+      "title": "블루핸즈태양광",
+      "address": "경기도 용인시 기흥구 고매동 551-12",
+      "path": "/p/bluehands",
+      "revision": "R01",
+      "status": "실측 전 상담 초안",
+      "managementUrl": null
     }
   ]
 }

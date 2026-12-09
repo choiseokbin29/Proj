@@ -4,6 +4,14 @@
   "outputDirectory": "public",
   "rewrites": [
     {
+      "source": "/p/bluehands",
+      "destination": "/bluehands.html"
+    },
+    {
+      "source": "/p/bluehands/",
+      "destination": "/bluehands.html"
+    },
+    {
       "source": "/p/yubang-864",
       "destination": "/tennis1.html"
     },
