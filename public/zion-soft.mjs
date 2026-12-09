@@ -1,4 +1,6 @@
 const services=[
+['최석빈의 작품 서재','찰출판사의 작품 소개와 전자책·웹북 콘텐츠。','seokbin-story-shelf','출판·작품'],
+['피프티 FIFTY · 온비 웹북','삽화와 사운드가 연결되는 인터랙티브 웹북 시제품。','fifty-onbi-webbook','출판·웹북'],
 ['에너지AI','현장 영업과 고객 상담을 연결하는 에너지 플랫폼。','energy-ai-mobile-seokbin','플랫폼'],
 ['에너지설계','태양광 모듈 배치와 설계·도면 출력。','energy-ai-module-design','설계'],
 ['태행서','태양광 행정서류와 설계자료를 연결하는 업무 웹。','taehaengseo-solar-docs','행정'],
