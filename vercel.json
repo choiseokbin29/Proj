@@ -4,6 +4,10 @@
   "outputDirectory": "public",
   "rewrites": [
     {
+      "source": "/zion-soft",
+      "destination": "/zion-soft.html"
+    },
+    {
       "source": "/p/bluehands",
       "destination": "/bluehands.html"
     },
