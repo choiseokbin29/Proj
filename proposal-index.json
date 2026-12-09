@@ -9,6 +9,15 @@
       "status": "검토용 초안",
       "sourceDesignId": null,
       "managementUrl": null
+    },
+    {
+      "id": "yubang-864",
+      "address": "경기도 용인시 처인구 유방동 864번지 일원",
+      "path": "/p/yubang-864",
+      "revision": "R01",
+      "status": "도면 기반 상담 초안",
+      "sourceDesignId": "drawing-A-3",
+      "managementUrl": null
     }
   ]
 }
